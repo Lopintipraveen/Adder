@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/VLSIDESIGN/achari
+vpa
+!s110 1786198454
+!i10b 1
+!s100 Im4R@T^P2bi0oN^]jJ4]51
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I?K>S5KT3AXW39NAQiFUl:1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1786198392
+8ac.v
+Fac.v
+!i122 1
+L0 1 13
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1786198454.000000
+!s107 ac.v|
+!s90 ac.v|
+!i113 1
+Z4 tCvgOpt 0
+vpaveen
+!s110 1786198455
+!i10b 1
+!s100 7CJXMz?]goE?[55^]RU0b2
+R1
+I>d[kGUozbz7]aA4GB`@dQ0
+R2
+R0
+w1786198433
+8hartb.v
+Fhartb.v
+!i122 2
+L0 1 16
+R3
+r1
+!s85 0
+31
+!s108 1786198455.000000
+!s107 hartb.v|
+!s90 hartb.v|
+!i113 1
+R4
