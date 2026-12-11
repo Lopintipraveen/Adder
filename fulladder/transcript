@@ -1,0 +1,35 @@
+# ERROR: No extended dataflow license exists
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:01:03 on Sep 27,2026
+# vlog -reportprogress 300 fullde.v 
+# -- Compiling module praveen
+# 
+# Top level modules:
+# 	praveen
+# End time: 22:01:03 on Sep 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:01:03 on Sep 27,2026
+# vlog -reportprogress 300 fulltb.v 
+# -- Compiling module praveenachari
+# 
+# Top level modules:
+# 	praveenachari
+# End time: 22:01:03 on Sep 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim praveenachari 
+# Start time: 22:01:03 on Sep 27,2026
+# Loading work.praveenachari
+# Loading work.praveen
+# 0 0 0   0 0
+# 0 0 1   1 0
+# 0 1 0   1 0
+# 0 1 1   0 1
+# 1 0 0   1 0
+# 1 0 1   0 1
+# 1 1 0   0 1
+# 1 1 1   1 1
+# End time: 22:03:23 on Sep 27,2026, Elapsed time: 0:02:20
+# Errors: 0, Warnings: 0

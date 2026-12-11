@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/VLSIDESIGN/paradder
+vadder_tb
+Z1 !s110 1787227953
+!i10b 1
+!s100 YVkDg>3QAg:O6Oa1ej=Y^2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IX6jW4B5JJ@610Z3=3V[D70
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1787227950
+8partb.v
+Fpartb.v
+!i122 30
+L0 1 14
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1787227953.000000
+!s107 partb.v|
+!s90 partb.v|
+!i113 1
+Z6 tCvgOpt 0
+vbitparalleladder
+!s110 1787227952
+!i10b 1
+!s100 BnNBB@GQodgLjGk;bTM`52
+R2
+IieJ`TUNz?dW?A4VYkWeLF0
+R3
+R0
+w1787158203
+8parAadd.v
+FparAadd.v
+!i122 28
+L0 1 9
+R4
+r1
+!s85 0
+31
+!s108 1787227952.000000
+!s107 parAadd.v|
+!s90 parAadd.v|
+!i113 1
+R6
+vpraveen
+R1
+!i10b 1
+!s100 =C5Oc6jaLGeN@X9YWoCc;3
+R2
+If4A^96<Xah5enKaFQfTOL1
+R3
+R0
+w1787158130
+8full.v
+Ffull.v
+!i122 29
+L0 1 17
+R4
+r1
+!s85 0
+31
+R5
+!s107 full.v|
+!s90 full.v|
+!i113 1
+R6
